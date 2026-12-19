@@ -26,6 +26,7 @@ requires-python = "~=3.6"
 dependencies = [
     "lxml",
     "numpy",
+    "packaging",
     "platformdirs",
     "python-dateutil",
 ]
@@ -81,7 +82,7 @@ dev = ["flake8", "pytest>=4.6", "pytest-cov", "pytest-xdist", "scipy"]
 "read_ICGEM_geoid_grids.py" = "geoid_toolkit.scripts.read_ICGEM_geoid_grids:main"
 
 [tool.setuptools.packages.find]
-exclude = ["test*", "run*"]
+exclude = ["doc*", "test*", "run*"]
 
 [tool.pytest.ini_options]
 minversion = "6.0"
@@ -197,6 +198,7 @@ description = "Run flake8 to check for compilation errors"
 [tool.pixi.dependencies]
 lxml = "*"
 numpy = "*"
+packaging = "*"
 platformdirs = "*"
 python-dateutil = "*"
 

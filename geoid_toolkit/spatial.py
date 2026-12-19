@@ -1755,7 +1755,7 @@ def to_dms(d: np.ndarray):
     second: np.ndarray
         Seconds (arcseconds)
     """
-    sign = np.sign(d)
+    sign = np.where(np.signbit(d), -1.0, 1.0)
     minute, second = np.divmod(np.abs(d) * 3600.0, 60.0)
     degree, minute = np.divmod(minute, 60.0)
     return (sign * degree, minute, second)
@@ -1765,6 +1765,7 @@ def from_dms(
     degree: np.ndarray,
     minute: np.ndarray,
     second: np.ndarray,
+    **kwargs,
 ):
     """
     Convert degrees, minutes and seconds to decimal degrees
@@ -1777,13 +1778,24 @@ def from_dms(
         Minutes (arcminutes)
     second: np.ndarray
         Seconds (arcseconds)
+    sign: np.ndarray or None, default None
+        Sign of the angle
+
+        if ``None`` it will be inferred from the degree array
 
     Returns
     -------
     d: np.ndarray
         Angle (decimal degrees)
     """
-    sign = np.sign(degree)
+    # default keyword arguments
+    kwargs.setdefault('sign', None)
+    # infer sign if not provided
+    if kwargs.get('sign') is None:
+        sign = np.where(np.signbit(degree), -1.0, 1.0)
+    else:
+        sign = np.where(np.signbit(kwargs['sign']), -1.0, 1.0)
+    # compute decimal degrees from DMS components
     d = np.abs(degree) + minute / 60.0 + second / 3600.0
     return sign * d
 

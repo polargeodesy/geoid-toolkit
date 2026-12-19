@@ -70,9 +70,9 @@ python3 -m pip install git+https://github.com/polargeodesy/geoid-toolkit.git
 
 ### Running with Pixi
 
-Alternatively, you can use [Pixi](https://pixi.sh/) for a streamlined workspace environment:
+Alternatively, you can use [Pixi](https://pixi.prefix.dev/) for a streamlined workspace environment:
 
-1. Install Pixi following the [installation instructions](https://pixi.sh/latest/#installation)
+1. Install Pixi following the [installation instructions](https://pixi.prefix.dev/latest/#installation)
 2. Clone the project repository:
 
 ```bash
@@ -91,7 +91,7 @@ cd geoid-toolkit
 pixi run start
 ```
 
-This will automatically create the environment, install all dependencies, and launch JupyterLab in the [notebooks](./doc/source/notebooks/) directory.
+This will automatically create the environment, install all dependencies, and launch JupyterLab in the [notebooks](https://github.com/polargeodesy/geoid-toolkit/tree/main/doc/source/notebooks) directory.
 
 ## Resources
 

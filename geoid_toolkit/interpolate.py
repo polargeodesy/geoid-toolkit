@@ -89,9 +89,6 @@ class Interpolate:
         """Validate the shape of the input values"""
         if self.fp.shape != self.shape:
             raise ValueError('Input shape does not match expected')
-        # set longitudinal convention to be 0:360 degrees
-        if self.xp.min() < 0.0:
-            self.xp = np.where(self.xp < 0.0, self.xp + 360.0, self.xp)
         # check that the grid is increasing in the y-direction
         if self.yp[1] - self.yp[0] <= 0.0:
             self.yp = self.yp[::-1]

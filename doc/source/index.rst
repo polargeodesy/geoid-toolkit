@@ -14,13 +14,15 @@ Introduction
 
     .. grid-item-card::  Installation
       :text-align: center
-      :link: ./getting_started/Install.html
+      :link: getting_started/Install
+      :link-type: doc
 
       :material-outlined:`download;5em`
 
     .. grid-item-card::  Examples
       :text-align: center
-      :link: ./user_guide/Examples.html
+      :link: user_guide/Examples
+      :link-type: doc
 
       :material-outlined:`apps;5em`
 
@@ -32,13 +34,15 @@ Contribute
 
     .. grid-item-card::  Guidelines
       :text-align: center
-      :link: ./getting_started/Contributing.html
+      :link: getting_started/Contributing
+      :link-type: doc
 
       :material-outlined:`groups;5em`
 
     .. grid-item-card::  Code of Conduct
       :text-align: center
-      :link: ./getting_started/Code-of-Conduct.html
+      :link: getting_started/Code-of-Conduct
+      :link-type: doc
 
       :material-outlined:`gavel;5em`
 
@@ -50,7 +54,8 @@ Contribute
 
     .. grid-item-card::  Citation Information
       :text-align: center
-      :link: ./project/Citations.html
+      :link: project/Citations
+      :link-type: doc
 
       :material-outlined:`alternate_email;5em`
 

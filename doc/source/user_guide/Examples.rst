@@ -17,5 +17,6 @@ Examples
 
     .. grid-item-card::  Calculate Geoidal Undulation
       :text-align: center
-      :link: ../notebooks/Calculate-Geoidal-Undulation.html
+      :link: ../notebooks/Calculate-Geoidal-Undulation
+      :link-type: doc
       :link-alt: Calculates geoidal undulations from a gravity field model
